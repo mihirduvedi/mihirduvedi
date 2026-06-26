@@ -37,4 +37,4 @@ I'm a student at USC. On paper I'm a Spanish major, and I'm in the process of ad
 
 ### 📫 Reach me
 
-- [linkedin.com/in/mihir-duvedi](https://linkedin.com/in/mihir-duvedi)
+- [linkedin.com/in/mihir-duvedi](https://linkedin.com/in/mihirduvedi)
