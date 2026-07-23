@@ -2,9 +2,9 @@
 
 I'm a student at USC. I'm a Spanish major and in the process of adding a CS major too.
 
-🔭 **Right now I'm building [Atrium](https://github.com/mihirduvedi/atrium-fitness-app)**, a workout tracker that looks at how your recent sessions went and tells you what to train next. It runs fully offline on a local SQLite database, syncs up to a Postgres backend in the background, and keeps the next-workout logic in its own TypeScript module with its own tests. The AI coaching layer is what I'm building next.
+**Right now I'm building [Atrium](https://github.com/mihirduvedi/atrium-fitness-app)**, a workout tracker that looks at how your recent sessions went and tells you what to train next. It runs fully offline on a local SQLite database, syncs up to a Postgres backend in the background, and keeps the next-workout logic in its own TypeScript module with its own tests. The AI coaching layer is what I'm building next.
 
-⚙️ **Also sharpening my [Autocomplete Engine](https://github.com/mihirduvedi/autocomplete-engine)** — optimizing the per-keystroke latency and training it on a much larger corpus so the suggestions hold up beyond the initial dataset it started on.
+**Also sharpening my [Autocomplete Engine](https://github.com/mihirduvedi/autocomplete-engine)** — optimizing the per-keystroke latency and training it on a much larger corpus so the suggestions hold up beyond the initial dataset it started on.
 
 ---
 
