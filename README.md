@@ -1,6 +1,6 @@
 # Hi, I'm Mihir 👋
 
-I'm a student at USC. On paper I'm a Spanish major, and I'm in the process of adding a CS major too.
+I'm a student at USC. I'm a Spanish major and in the process of adding a CS major too.
 
 🔭 **Right now I'm building [Atrium](https://github.com/mihirduvedi/atrium-fitness-app)**, a workout tracker that looks at how your recent sessions went and tells you what to train next. It runs fully offline on a local SQLite database, syncs up to a Postgres backend in the background, and keeps the next-workout logic in its own TypeScript module with its own tests. The AI coaching layer is what I'm building next.
 
